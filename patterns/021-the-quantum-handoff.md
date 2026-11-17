@@ -30,4 +30,4 @@ Nobody understands the entire workflow. Not even the developer. Yet everything g
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](020-the-perfectly-entertaining-history.md) · [Next →](998-the-continuous-degradation-cycle.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](020-the-perfectly-entertaining-history.md) · [Next →](022-the-never-ending-feature-list.md)

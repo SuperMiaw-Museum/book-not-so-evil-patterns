@@ -32,4 +32,4 @@ The book becomes a comprehensive record of its own development process. Naturall
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](021-the-quantum-handoff.md) · [Next →](999-the-technical-autobiography.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](022-the-never-ending-feature-list.md) · [Next →](999-the-technical-autobiography.md)

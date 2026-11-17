@@ -23,5 +23,6 @@
 - [019 — The perfectly managed software afterlife](patterns/019-the-perfectly-managed-software-afterlife.md) · lifecycle
 - [020 — The perfectly entertaining history](patterns/020-the-perfectly-entertaining-history.md) · version control
 - [021 — The quantum handoff](patterns/021-the-quantum-handoff.md) · automation
+- [022 — The never-ending feature list](patterns/022-the-never-ending-feature-list.md) · productivity
 - [998 — The continuous degradation cycle](patterns/998-the-continuous-degradation-cycle.md) · methodology
 - [999 — The technical autobiography](patterns/999-the-technical-autobiography.md) · documentation
