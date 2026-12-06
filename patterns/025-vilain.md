@@ -44,4 +44,4 @@ Termination condition: none.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](024-the-boolean-garland.md) · [Next →](998-the-continuous-degradation-cycle.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](024-the-boolean-garland.md) · [Next →](026-hero.md)

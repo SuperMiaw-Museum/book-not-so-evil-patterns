@@ -27,5 +27,6 @@
 - [023 — Office-oriented programming (OOP)](patterns/023-office-oriented-programming.md) · software engineering
 - [024 — The boolean garland](patterns/024-the-boolean-garland.md) · software architecture
 - [025 — VILAIN](patterns/025-vilain.md) · optimization
+- [026 — HERO](patterns/026-hero.md) · optimization
 - [998 — The continuous degradation cycle](patterns/998-the-continuous-degradation-cycle.md) · methodology
 - [999 — The technical autobiography](patterns/999-the-technical-autobiography.md) · documentation
