@@ -34,5 +34,6 @@
 - [030 — Schrödinger's service](patterns/030-schrodingers-service.md) · software architecture
 - [031 — CFDD](patterns/031-cfdd.md) · software architecture
 - [032 — The lightweight alternative](patterns/032-the-lightweight-alternative.md) · software architecture
+- [033 — BDP](patterns/033-bdp.md) · methodology
 - [998 — The continuous degradation cycle](patterns/998-the-continuous-degradation-cycle.md) · methodology
 - [999 — The technical autobiography](patterns/999-the-technical-autobiography.md) · documentation
