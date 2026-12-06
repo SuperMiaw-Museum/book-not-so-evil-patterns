@@ -1,5 +1,11 @@
 # The lightweight alternative
 
+**Pattern 030 · Category: software architecture**
+
+**Created: 2026-12-06T11:43:08Z**
+
+**Modified: 2026-12-06T11:51:06Z**
+
 ```
                    )            )            )
                   (            (            (

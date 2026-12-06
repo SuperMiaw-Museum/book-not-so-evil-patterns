@@ -21,6 +21,7 @@ This is a small, single-author satirical book in Markdown, intended to be read d
 - Keep one Markdown file per pattern under `patterns/`.
 - Name files `NNN-kebab-case-title.md`. Normal chapters start at `001`; compute the next normal ID dynamically as the highest existing normal chapter ID plus one, excluding reserved identifiers `998` and `999`. Reserve `998-the-continuous-degradation-cycle.md` permanently for The continuous degradation cycle, immediately before the permanent epilogue, `999-the-technical-autobiography.md`, The technical autobiography. Never assign `998` or `999` to a normal chapter. Do not renumber or recycle identifiers except for an explicitly author-approved reordering; the two reserved chapters always retain `998` and `999`, respectively.
 - Begin each chapter with a readable `# Title`, followed by Markdown metadata: `**Pattern NNN · Category: category**`.
+- Separate the title, each metadata field, and the following tagline or illustration with one blank line.
 - Use sentence case for human-readable titles and headings: capitalize the first word and proper nouns only (e.g. `The surprise trigger`), not PascalCase or Title Case. Keep filenames in lowercase kebab-case.
 - Do not use YAML front matter, Liquid templates, or site-specific metadata.
 - Do not include editorial status fields (such as `draft` or `published`). New chapters still require author review before any Git publication.
@@ -30,7 +31,7 @@ This is a small, single-author satirical book in Markdown, intended to be read d
 - Include exactly one concise, ironic tagline after the dates and before `## Problem`, formatted `> *“Tagline.”*`.
 - Use exactly these section headings, once each and in this order: `## Problem`, `## Solution`, `## Benefits`, `## Success metric`, and `## The ultimate achievement`. Preserve this spelling and sentence case.
 
-- Author-approved exception: `030-the-lightweight-alternative.md` contains only its title, fenced ASCII illustration (including dialogue), and standard navigation footer. Do not add chapter metadata, dates, tagline, or standard sections to this chapter. Validate its numbering, title, contents entry, and navigation normally; exempt it from metadata and section checks. Preserve the illustration as approved.
+- Author-approved exception: `030-the-lightweight-alternative.md` contains its title, standard chapter metadata and dates, fenced ASCII illustration (including dialogue), and standard navigation footer. Do not add a tagline or standard sections to this chapter. Validate its numbering, title, metadata, contents entry, and navigation normally; exempt it from tagline and section checks. Preserve the illustration as approved.
 
 ## Reading and navigation
 

@@ -1,7 +1,10 @@
 # The boolean garland
+
 **Pattern 006 · Category: software architecture**
+
 **Created: 2026-12-06T11:05:49Z**
-**Modified: 2026-12-06T11:48:05Z**
+
+**Modified: 2026-12-06T11:51:06Z**
 
 > *“Why use a state machine when you can combine booleans for Christmas?”*
 

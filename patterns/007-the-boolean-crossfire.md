@@ -1,7 +1,10 @@
 # The boolean crossfire
+
 **Pattern 007 · Category: software architecture**
+
 **Created: 2026-12-06T11:23:54Z**
-**Modified: 2026-12-06T11:48:05Z**
+
+**Modified: 2026-12-06T11:51:06Z**
 
 > *“Every component deserves the freedom to change the application state.”*
 

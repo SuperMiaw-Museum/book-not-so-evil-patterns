@@ -1,7 +1,10 @@
 # CFDD
+
 **Pattern 009 · Category: software architecture**
+
 **Created: 2026-12-06T11:31:38Z**
-**Modified: 2026-12-06T11:48:05Z**
+
+**Modified: 2026-12-06T11:51:06Z**
 
 > *“Why centralize state transitions when your IDE has a search function?”*
 
