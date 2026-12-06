@@ -46,4 +46,4 @@ The application supports more states than its developers can enumerate. The Chri
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](023-office-oriented-programming.md) · [Next →](025-vilain.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](023-oop.md) · [Next →](025-vilain.md)

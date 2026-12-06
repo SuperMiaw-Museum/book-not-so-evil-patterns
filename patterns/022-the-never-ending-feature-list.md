@@ -30,4 +30,4 @@ A multiplayer leaderboard is already being specified.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](021-the-quantum-handoff.md) · [Next →](023-office-oriented-programming.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](021-the-quantum-handoff.md) · [Next →](023-oop.md)

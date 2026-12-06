@@ -24,7 +24,7 @@
 - [020 — The perfectly entertaining history](patterns/020-the-perfectly-entertaining-history.md) · version control
 - [021 — The quantum handoff](patterns/021-the-quantum-handoff.md) · automation
 - [022 — The never-ending feature list](patterns/022-the-never-ending-feature-list.md) · productivity
-- [023 — Office-oriented programming (OOP)](patterns/023-office-oriented-programming.md) · software engineering
+- [023 — OOP](patterns/023-oop.md) · software engineering
 - [024 — The boolean garland](patterns/024-the-boolean-garland.md) · software architecture
 - [025 — VILAIN](patterns/025-vilain.md) · optimization
 - [026 — HERO](patterns/026-hero.md) · optimization
