@@ -1,10 +1,10 @@
 # The software museum
 
-**Pattern 013 · Category: software architecture**
+**Pattern 018 · Category: software architecture**
 
 **Created: 2026-10-26T10:11:31Z**
 
-**Modified: 2026-10-26T10:21:15Z**
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“Good software solves problems. Great software demonstrates design patterns.”*
 
@@ -39,4 +39,4 @@ The application no longer serves a purpose. Fortunately, it is now open to visit
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](012-the-infinite-ai-feedback-loop.md) · [Next →](014-the-book-as-code.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](017-the-perfectly-shareable-project.md) · [Next →](019-the-perfectly-managed-software-afterlife.md)

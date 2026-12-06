@@ -1,6 +1,7 @@
 # The boolean garland
-**Pattern 024 · Category: software architecture**
+**Pattern 006 · Category: software architecture**
 **Created: 2026-12-06T11:05:49Z**
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“Why use a state machine when you can combine booleans for Christmas?”*
 
@@ -46,4 +47,4 @@ The application supports more states than its developers can enumerate. The Chri
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](023-oop.md) · [Next →](025-vilain.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](005-the-surprise-trigger.md) · [Next →](007-the-boolean-crossfire.md)

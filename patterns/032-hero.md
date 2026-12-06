@@ -1,6 +1,7 @@
 # HERO
-**Pattern 026 · Category: optimization**
+**Pattern 032 · Category: optimization**
 **Created: 2026-12-06T11:12:30Z**
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“You don't have enough free time. We have a solution for you.”*
 
@@ -23,4 +24,4 @@ Termination condition: good enough.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](025-vilain.md) · [Next →](027-adi.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](031-vilain.md) · [Next →](033-adi.md)

@@ -1,8 +1,10 @@
 # The perfectly entertaining history
 
-**Pattern 020 · Category: version control**
+**Pattern 012 · Category: version control**
 
 **Created: 2026-10-31T12:59:09Z**
+
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“Make every commit memorable.”*
 
@@ -34,4 +36,4 @@ A production regression is eventually traced to a commit titled `fix: the cake i
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](019-the-perfectly-managed-software-afterlife.md) · [Next →](021-the-quantum-handoff.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](011-the-ultimate-cleanup.md) · [Next →](013-the-application-collection.md)

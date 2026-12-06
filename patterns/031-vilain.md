@@ -1,6 +1,7 @@
 # VILAIN
-**Pattern 025 · Category: optimization**
+**Pattern 031 · Category: optimization**
 **Created: 2026-12-06T11:09:19Z**
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“Do you have so much free time that you don't know what to do with it?”*
 
@@ -44,4 +45,4 @@ Termination condition: none.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](024-the-boolean-garland.md) · [Next →](026-hero.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](030-the-lightweight-alternative.md) · [Next →](032-hero.md)

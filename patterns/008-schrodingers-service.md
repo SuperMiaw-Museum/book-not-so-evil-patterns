@@ -1,6 +1,7 @@
 # Schrödinger's service
-**Pattern 030 · Category: software architecture**
+**Pattern 008 · Category: software architecture**
 **Created: 2026-12-06T11:26:39Z**
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“Why stop at quantum when you can superpose even more states?”*
 
@@ -33,4 +34,4 @@ At least there is no error.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](029-the-boolean-crossfire.md) · [Next →](031-cfdd.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](007-the-boolean-crossfire.md) · [Next →](009-cfdd.md)

@@ -1,10 +1,10 @@
 # The quantum handoff
 
-**Pattern 021 · Category: automation**
+**Pattern 028 · Category: automation**
 
 **Created: 2026-11-16T10:57:49Z**
 
-**Modified: 2026-11-16T10:59:32Z**
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“Chaos in. Structure out.”*
 
@@ -30,4 +30,4 @@ Nobody understands the entire workflow. Not even the developer. Yet everything g
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](020-the-perfectly-entertaining-history.md) · [Next →](022-the-never-ending-feature-list.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](027-oop.md) · [Next →](029-qdd.md)

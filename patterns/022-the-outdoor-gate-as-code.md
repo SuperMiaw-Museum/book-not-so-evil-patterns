@@ -1,8 +1,10 @@
 # The outdoor gate as code
 
-**Pattern 015 · Category: devops**
+**Pattern 022 · Category: devops**
 
 **Created: 2026-10-27T11:25:58Z**
+
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“When handmade looks like agentic software development.”*
 
@@ -34,4 +36,4 @@ All the latest software engineering trends have been adopted. The renovation its
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](014-the-book-as-code.md) · [Next →](016-the-perfect-application-logo.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](021-bdp.md) · [Next →](023-the-perfectly-planned-vacation.md)

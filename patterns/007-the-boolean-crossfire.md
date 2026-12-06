@@ -1,6 +1,7 @@
 # The boolean crossfire
-**Pattern 029 · Category: software architecture**
+**Pattern 007 · Category: software architecture**
 **Created: 2026-12-06T11:23:54Z**
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“Every component deserves the freedom to change the application state.”*
 
@@ -36,4 +37,4 @@ The application isn't.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](028-qdd.md) · [Next →](030-schrodingers-service.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](006-the-boolean-garland.md) · [Next →](008-schrodingers-service.md)

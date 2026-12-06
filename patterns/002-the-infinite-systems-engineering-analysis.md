@@ -1,8 +1,10 @@
 # The infinite systems engineering analysis
 
-**Pattern 003 · Category: process**
+**Pattern 002 · Category: process**
 
 **Created: 2026-10-22T17:05:21Z**
+
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“Why implement a solution when you can analyze it forever?”*
 
@@ -30,4 +32,4 @@ The final recommendation is the original straightforward solution.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](002-the-surprise-trigger.md) · [Next →](004-the-automated-automation.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](001-the-website-itself.md) · [Next →](003-too-many-choices.md)

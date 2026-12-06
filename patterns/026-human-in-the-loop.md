@@ -1,10 +1,10 @@
 # Human in the loop
 
-**Pattern 018 · Category: AI**
+**Pattern 026 · Category: AI**
 
 **Created: 2026-10-31T12:01:10Z**
 
-**Modified: 2026-10-31T12:41:55Z**
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“Who came first, the human or the agent?”*
 
@@ -34,4 +34,4 @@ Humans enjoy working with AI so much that they no longer remember when to stop.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](017-the-perfectly-planned-vacation.md) · [Next →](019-the-perfectly-managed-software-afterlife.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](025-the-infinite-ai-feedback-loop.md) · [Next →](027-oop.md)

@@ -1,8 +1,10 @@
 # The perfectly planned vacation
 
-**Pattern 017 · Category: productivity**
+**Pattern 023 · Category: productivity**
 
 **Created: 2026-10-28T16:05:32Z**
+
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“Your time off deserves proper planning.”*
 
@@ -38,4 +40,4 @@ The vacation planner is finally ready. Unfortunately, the vacation is over.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](016-the-perfect-application-logo.md) · [Next →](018-human-in-the-loop.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](022-the-outdoor-gate-as-code.md) · [Next →](024-the-perfectly-supervised-agent.md)

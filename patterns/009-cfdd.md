@@ -1,6 +1,7 @@
 # CFDD
-**Pattern 031 · Category: software architecture**
+**Pattern 009 · Category: software architecture**
 **Created: 2026-12-06T11:31:38Z**
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“Why centralize state transitions when your IDE has a search function?”*
 
@@ -24,4 +25,4 @@ You have successfully documented a complete state machine without implementing o
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](030-schrodingers-service.md) · [Next →](032-the-lightweight-alternative.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](008-schrodingers-service.md) · [Next →](010-the-perfectly-tuned-system.md)

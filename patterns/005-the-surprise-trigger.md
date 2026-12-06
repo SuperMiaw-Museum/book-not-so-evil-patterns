@@ -1,10 +1,10 @@
 # The surprise trigger
 
-**Pattern 002 · Category: database**
+**Pattern 005 · Category: database**
 
 **Created: 2026-10-22T17:05:21Z**
 
-**Modified: 2026-10-26T10:21:15Z**
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“Data doesn't need an origin story.”*
 
@@ -32,4 +32,4 @@ The missing data producer turns out to be a trigger written years ago. It has be
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](001-the-website-itself.md) · [Next →](003-the-infinite-systems-engineering-analysis.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](004-the-ultimate-generic-system.md) · [Next →](006-the-boolean-garland.md)

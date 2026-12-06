@@ -1,8 +1,10 @@
 # The never-ending feature list
 
-**Pattern 022 · Category: productivity**
+**Pattern 015 · Category: productivity**
 
 **Created: 2026-11-17T11:16:39Z**
+
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“There's always room for one more feature.”*
 
@@ -30,4 +32,4 @@ A multiplayer leaderboard is already being specified.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](021-the-quantum-handoff.md) · [Next →](023-oop.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](014-the-automated-automation.md) · [Next →](016-the-perfect-application-logo.md)

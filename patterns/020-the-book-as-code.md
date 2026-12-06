@@ -1,8 +1,10 @@
 # The book as code
 
-**Pattern 014 · Category: devops**
+**Pattern 020 · Category: devops**
 
 **Created: 2026-10-26T10:29:52Z**
+
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“Writing is temporary. Infrastructure is forever.”*
 
@@ -37,4 +39,4 @@ Your book now has a fully automated release pipeline. Unfortunately, nobody has 
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](013-the-software-museum.md) · [Next →](015-the-outdoor-gate-as-code.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](019-the-perfectly-managed-software-afterlife.md) · [Next →](021-bdp.md)

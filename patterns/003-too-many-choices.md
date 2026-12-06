@@ -1,8 +1,10 @@
 # Too many choices
 
-**Pattern 006 · Category: process**
+**Pattern 003 · Category: process**
 
 **Created: 2026-10-22T17:05:21Z**
+
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“Why decide when you can compare one more alternative?”*
 
@@ -30,4 +32,4 @@ The project is postponed because starting it became too complicated.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](005-the-ultimate-generic-system.md) · [Next →](007-the-application-collection.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](002-the-infinite-systems-engineering-analysis.md) · [Next →](004-the-ultimate-generic-system.md)

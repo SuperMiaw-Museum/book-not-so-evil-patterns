@@ -1,8 +1,10 @@
 # The automated automation
 
-**Pattern 004 · Category: devops**
+**Pattern 014 · Category: devops**
 
 **Created: 2026-10-22T17:05:21Z**
+
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“Manual intervention is a bug. Even when fixing it becomes your full-time job.”*
 
@@ -30,4 +32,4 @@ A manual checklist is introduced to make sure all the automations are still aliv
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](003-the-infinite-systems-engineering-analysis.md) · [Next →](005-the-ultimate-generic-system.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](013-the-application-collection.md) · [Next →](015-the-never-ending-feature-list.md)

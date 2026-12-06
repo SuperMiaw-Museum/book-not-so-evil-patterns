@@ -1,10 +1,10 @@
 # The application collection
 
-**Pattern 007 · Category: maintenance**
+**Pattern 013 · Category: maintenance**
 
 **Created: 2026-10-22T17:05:21Z**
 
-**Modified: 2026-10-25T20:30:56Z**
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“The best software is software you can maintain forever.”*
 
@@ -43,4 +43,4 @@ It also needs updates.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](006-too-many-choices.md) · [Next →](008-the-perfectly-supervised-agent.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](012-the-perfectly-entertaining-history.md) · [Next →](014-the-automated-automation.md)

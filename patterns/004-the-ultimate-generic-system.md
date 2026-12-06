@@ -1,8 +1,10 @@
 # The ultimate generic system
 
-**Pattern 005 · Category: architecture**
+**Pattern 004 · Category: architecture**
 
 **Created: 2026-10-22T17:05:21Z**
+
+**Modified: 2026-12-06T11:48:05Z**
 
 > *“Why solve one problem when you can theoretically solve them all?”*
 
@@ -30,4 +32,4 @@ Developers create a smaller custom implementation to avoid using the generic sys
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](004-the-automated-automation.md) · [Next →](006-too-many-choices.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](003-too-many-choices.md) · [Next →](005-the-surprise-trigger.md)
