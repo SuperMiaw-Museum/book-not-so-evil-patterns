@@ -33,4 +33,4 @@ At least there is no error.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](029-the-boolean-crossfire.md) · [Next →](998-the-continuous-degradation-cycle.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](029-the-boolean-crossfire.md) · [Next →](031-cfdd.md)
