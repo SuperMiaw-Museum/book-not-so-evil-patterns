@@ -24,4 +24,4 @@ You have successfully documented a complete state machine without implementing o
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](030-schrodingers-service.md) · [Next →](998-the-continuous-degradation-cycle.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](030-schrodingers-service.md) · [Next →](032-the-lightweight-alternative.md)

@@ -30,6 +30,8 @@ This is a small, single-author satirical book in Markdown, intended to be read d
 - Include exactly one concise, ironic tagline after the dates and before `## Problem`, formatted `> *“Tagline.”*`.
 - Use exactly these section headings, once each and in this order: `## Problem`, `## Solution`, `## Benefits`, `## Success metric`, and `## The ultimate achievement`. Preserve this spelling and sentence case.
 
+- Author-approved exception: `032-the-lightweight-alternative.md` contains only its title, fenced ASCII illustration (including dialogue), and standard navigation footer. Do not add chapter metadata, dates, tagline, or standard sections to this chapter. Validate its numbering, title, contents entry, and navigation normally; exempt it from metadata and section checks. Preserve the illustration as approved.
+
 ## Reading and navigation
 
 - Treat README.md as author-owned and read-only. It should remain an inviting entry point, but do not edit it.
