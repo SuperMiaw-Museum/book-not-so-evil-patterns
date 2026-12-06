@@ -31,5 +31,6 @@
 - [027 — ADI](patterns/027-adi.md) · AI
 - [028 — QDD](patterns/028-qdd.md) · AI
 - [029 — The boolean crossfire](patterns/029-the-boolean-crossfire.md) · software architecture
+- [030 — Schrödinger's service](patterns/030-schrodingers-service.md) · software architecture
 - [998 — The continuous degradation cycle](patterns/998-the-continuous-degradation-cycle.md) · methodology
 - [999 — The technical autobiography](patterns/999-the-technical-autobiography.md) · documentation

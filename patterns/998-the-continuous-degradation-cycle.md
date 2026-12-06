@@ -32,4 +32,4 @@ The book becomes a comprehensive record of its own development process. Naturall
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](029-the-boolean-crossfire.md) · [Next →](999-the-technical-autobiography.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](030-schrodingers-service.md) · [Next →](999-the-technical-autobiography.md)

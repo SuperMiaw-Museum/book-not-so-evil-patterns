@@ -36,4 +36,4 @@ The application isn't.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](028-qdd.md) · [Next →](998-the-continuous-degradation-cycle.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](028-qdd.md) · [Next →](030-schrodingers-service.md)
