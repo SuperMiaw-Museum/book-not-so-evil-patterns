@@ -32,4 +32,4 @@ The book becomes a comprehensive record of its own development process. Naturall
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](024-the-boolean-garland.md) · [Next →](999-the-technical-autobiography.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](025-vilain.md) · [Next →](999-the-technical-autobiography.md)
