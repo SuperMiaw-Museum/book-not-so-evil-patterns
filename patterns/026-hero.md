@@ -23,4 +23,4 @@ Termination condition: good enough.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](025-vilain.md) · [Next →](998-the-continuous-degradation-cycle.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](025-vilain.md) · [Next →](027-adi.md)
