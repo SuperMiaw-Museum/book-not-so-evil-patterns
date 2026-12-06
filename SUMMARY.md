@@ -25,5 +25,6 @@
 - [021 — The quantum handoff](patterns/021-the-quantum-handoff.md) · automation
 - [022 — The never-ending feature list](patterns/022-the-never-ending-feature-list.md) · productivity
 - [023 — Office-oriented programming (OOP)](patterns/023-office-oriented-programming.md) · software engineering
+- [024 — The boolean garland](patterns/024-the-boolean-garland.md) · software architecture
 - [998 — The continuous degradation cycle](patterns/998-the-continuous-degradation-cycle.md) · methodology
 - [999 — The technical autobiography](patterns/999-the-technical-autobiography.md) · documentation

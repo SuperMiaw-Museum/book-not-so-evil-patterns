@@ -28,4 +28,4 @@ The corporate AI policy is now fully respected.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](022-the-never-ending-feature-list.md) · [Next →](998-the-continuous-degradation-cycle.md)
+[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](022-the-never-ending-feature-list.md) · [Next →](024-the-boolean-garland.md)
