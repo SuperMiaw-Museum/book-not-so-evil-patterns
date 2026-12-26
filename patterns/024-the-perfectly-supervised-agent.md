@@ -40,4 +40,4 @@ It only took three hours to explain how.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](023-the-perfectly-planned-vacation.md) · [Next →](025-the-infinite-ai-feedback-loop.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](023-the-perfectly-planned-vacation.md) · [Next →](025-the-infinite-ai-feedback-loop.md)

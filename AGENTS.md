@@ -8,13 +8,13 @@ This is a small, single-author satirical book in Markdown, intended to be read d
 
 ## Priorities
 
-1. Keep the structure minimal: Markdown chapters, README.md, and SUMMARY.md. Do not add dependencies, frameworks, CMSs, plugins, or build pipelines.
+1. Keep the structure minimal: Markdown chapters and README.md. Do not add dependencies, frameworks, CMSs, plugins, or build pipelines.
 2. Preserve the author's voice: dry, playful, technical satire. Write in English.
 3. Never invent real-world incidents and present them as facts. Fictionalize examples and anonymize user-provided anecdotes. Fiction must remain credible to experienced developers.
 4. Draft for the author to review. Do not initialize or configure Git, commit, push, or publish unless explicitly asked.
 5. Do not modify unrelated files. Change existing chapter identifiers or filenames only for an explicitly author-approved reordering; otherwise preserve them.
 6. This project has no hosting, build, Jekyll, HTML/CSS, or deployment. Do not introduce or configure any of them.
-7. Never modify `README.md` under any circumstances during agent tasks. It is exclusively edited by the author in conversation; ask for explicit handoff rather than changing it, even for navigation or consistency fixes.
+7. The introduction and presentation of `README.md` are author-owned; ask for explicit handoff before editing them. Agents may update the Contents table as required by approved chapter integrations or reordering.
 
 ## Markdown chapters
 
@@ -35,16 +35,16 @@ This is a small, single-author satirical book in Markdown, intended to be read d
 
 ## Reading and navigation
 
-- Treat README.md as author-owned and read-only. It should remain an inviting entry point, but do not edit it.
-- Maintain SUMMARY.md as the linked table of contents in ascending normal chapter-number order, followed by chapters `998` and `999` exactly once each, in that order, with `999` always last. Insert each new normal chapter immediately before `998`; update the contents when adding or explicitly reordering chapters.
+- Treat README.md as the book cover and single source of truth for the table of contents. Preserve the author-owned presentation outside the Contents table.
+- Maintain the linked table of contents under `## Contents` in README.md as a Markdown table with columns Pattern, Title, and Category. Link each title to its chapter, preserve the displayed three-digit identifier and exact chapter category, and keep rows in ascending normal chapter-number order, followed by chapters `998` and `999` exactly once each, in that order, with `999` always last. Insert each new normal chapter immediately before `998`; update the contents when adding or explicitly reordering chapters.
 - Use relative Markdown links with explicit `.md` filenames, including cross-references between chapters.
-- End chapters with links to README.md, SUMMARY.md, and the previous/next chapters where available. Reading navigation must follow ascending normal chapter IDs, followed by `998` then `999`, which has no next chapter. When adding a normal chapter, insert it immediately before `998`, link the last normal chapter forward to `998`, and link `998` back to that last normal chapter. Link `998` forward to `999` and `999` back to `998`. Update neighboring navigation when adding or explicitly reordering chapters.
+- End chapters with a Book link to `../README.md`, a Contents link to `../README.md#contents`, and the previous/next chapters where available. Reading navigation must follow ascending normal chapter IDs, followed by `998` then `999`, which has no next chapter. When adding a normal chapter, insert it immediately before `998`, link the last normal chapter forward to `998`, and link `998` back to that last normal chapter. Link `998` forward to `999` and `999` back to `998`. Update neighboring navigation when adding or explicitly reordering chapters.
 - Use GitHub's native Markdown rendering. Avoid raw HTML, CSS, scripts, external fonts, tracking, and remote presentation dependencies.
 
 ## Validation
 
 - Check chapter numbering, filename uniqueness, title uniqueness, and agreement between filenames and readable metadata. Validate normal IDs independently of reserved identifiers `998` and `999`; verify that `998-the-continuous-degradation-cycle.md` and `999-the-technical-autobiography.md` retain their permanent identifiers, that `999` is the sole permanent epilogue, and that next-ID selection computes the highest normal chapter ID plus one, excluding both reserved identifiers. Ensure normal chapters never use `998` or `999`.
-- Validate relative Markdown links and any heading anchors; ensure the contents lists every normal chapter once in ascending number order, followed by `998` then `999` exactly once each at the end. Check every previous/next link against that reading order, with the last normal chapter linking forward to `998`, `998` linking back to the last normal chapter and forward to `999`, `999` linking back to `998`, no next link from `999`, and no missing targets.
+- Validate relative Markdown links and any heading anchors; ensure the README Contents table matches chapter identifiers, titles, and categories and lists every normal chapter once in ascending number order, followed by `998` then `999` exactly once each at the end. Check every previous/next link against that reading order, with the last normal chapter linking forward to `998`, `998` linking back to the last normal chapter and forward to `999`, `999` linking back to `998`, no next link from `999`, and no missing targets.
 - Check that no YAML front matter, Liquid templates, or obsolete site/build artifacts remain.
 - For presentation-only conversions, verify that chapter prose is preserved.
 - No build or deployment is part of validation. Report what was and was not tested.

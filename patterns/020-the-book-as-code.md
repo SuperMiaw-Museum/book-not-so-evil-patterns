@@ -39,4 +39,4 @@ Your book now has a fully automated release pipeline. Unfortunately, nobody has 
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](019-the-perfectly-managed-software-afterlife.md) · [Next →](021-bdp.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](019-the-perfectly-managed-software-afterlife.md) · [Next →](021-bdp.md)

@@ -51,6 +51,7 @@ its necessary repository navigation updates. ChatGPT may perform small
 editorial integrations directly through authorized repository access;
 Codex remains a separate executor when needed or explicitly requested.
 Preserve approved prose and compact formatting during integration.
+Use sentence case for human-readable titles and headings, not Title Case or PascalCase. Preserve proper nouns, acronyms, and approved product names.
 For acronym-based patterns, prefer the acronym alone as the title and reveal
 its expansion in the Solution section, unless the author decides otherwise.
 Repository files and [AGENTS.md](AGENTS.md) are the source of truth for existing

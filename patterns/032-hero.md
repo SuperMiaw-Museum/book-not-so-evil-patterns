@@ -27,4 +27,4 @@ Termination condition: good enough.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](031-vilain.md) · [Next →](033-adi.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](031-vilain.md) · [Next →](033-adi.md)

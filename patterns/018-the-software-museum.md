@@ -39,4 +39,4 @@ The application no longer serves a purpose. Fortunately, it is now open to visit
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](017-the-perfectly-shareable-project.md) · [Next →](019-the-perfectly-managed-software-afterlife.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](017-the-perfectly-shareable-project.md) · [Next →](019-the-perfectly-managed-software-afterlife.md)

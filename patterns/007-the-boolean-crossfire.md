@@ -40,4 +40,4 @@ The application isn't.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](006-the-boolean-garland.md) · [Next →](008-schrodingers-service.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](006-the-boolean-garland.md) · [Next →](008-schrodingers-service.md)

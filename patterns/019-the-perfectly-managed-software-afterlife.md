@@ -36,4 +36,4 @@ The repository management system is eventually discontinued. Nobody can decide w
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](018-the-software-museum.md) · [Next →](020-the-book-as-code.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](018-the-software-museum.md) · [Next →](020-the-book-as-code.md)

@@ -34,4 +34,4 @@ Humans enjoy working with AI so much that they no longer remember when to stop.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](025-the-infinite-ai-feedback-loop.md) · [Next →](027-oop.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](025-the-infinite-ai-feedback-loop.md) · [Next →](027-oop.md)

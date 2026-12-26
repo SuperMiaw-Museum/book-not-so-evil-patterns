@@ -36,4 +36,4 @@ All the latest software engineering trends have been adopted. The renovation its
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](021-bdp.md) · [Next →](023-the-perfectly-planned-vacation.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](021-bdp.md) · [Next →](023-the-perfectly-planned-vacation.md)

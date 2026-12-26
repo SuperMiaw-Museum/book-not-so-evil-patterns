@@ -32,4 +32,4 @@ The project is postponed because starting it became too complicated.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](002-the-infinite-systems-engineering-analysis.md) · [Next →](004-the-ultimate-generic-system.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](002-the-infinite-systems-engineering-analysis.md) · [Next →](004-the-ultimate-generic-system.md)

@@ -36,4 +36,4 @@ A production regression is eventually traced to a commit titled `fix: the cake i
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](011-the-ultimate-cleanup.md) · [Next →](013-the-application-collection.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](011-the-ultimate-cleanup.md) · [Next →](013-the-application-collection.md)

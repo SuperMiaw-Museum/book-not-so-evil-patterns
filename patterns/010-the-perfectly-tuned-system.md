@@ -39,4 +39,4 @@ You just can't use it.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](009-cfdd.md) · [Next →](011-the-ultimate-cleanup.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](009-cfdd.md) · [Next →](011-the-ultimate-cleanup.md)

@@ -32,4 +32,4 @@ The site launches with a stunning homepage and an empty catalog.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [Next →](002-the-infinite-systems-engineering-analysis.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [Next →](002-the-infinite-systems-engineering-analysis.md)

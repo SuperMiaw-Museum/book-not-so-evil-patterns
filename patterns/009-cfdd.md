@@ -28,4 +28,4 @@ You have successfully documented a complete state machine without implementing o
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](008-schrodingers-service.md) · [Next →](010-the-perfectly-tuned-system.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](008-schrodingers-service.md) · [Next →](010-the-perfectly-tuned-system.md)

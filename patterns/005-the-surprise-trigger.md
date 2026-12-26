@@ -32,4 +32,4 @@ The missing data producer turns out to be a trigger written years ago. It has be
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](004-the-ultimate-generic-system.md) · [Next →](006-the-boolean-garland.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](004-the-ultimate-generic-system.md) · [Next →](006-the-boolean-garland.md)

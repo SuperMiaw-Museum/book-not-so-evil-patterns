@@ -32,4 +32,4 @@ A manual checklist is introduced to make sure all the automations are still aliv
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](013-the-application-collection.md) · [Next →](015-the-never-ending-feature-list.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](013-the-application-collection.md) · [Next →](015-the-never-ending-feature-list.md)

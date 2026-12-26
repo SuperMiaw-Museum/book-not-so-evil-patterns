@@ -50,4 +50,4 @@ The application supports more states than its developers can enumerate. The Chri
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](005-the-surprise-trigger.md) · [Next →](007-the-boolean-crossfire.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](005-the-surprise-trigger.md) · [Next →](007-the-boolean-crossfire.md)

@@ -40,4 +40,4 @@ The vacation planner is finally ready. Unfortunately, the vacation is over.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](022-the-outdoor-gate-as-code.md) · [Next →](024-the-perfectly-supervised-agent.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](022-the-outdoor-gate-as-code.md) · [Next →](024-the-perfectly-supervised-agent.md)

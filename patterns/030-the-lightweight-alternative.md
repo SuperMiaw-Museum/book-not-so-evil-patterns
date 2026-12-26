@@ -40,4 +40,4 @@
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](029-qdd.md) · [Next →](031-vilain.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](029-qdd.md) · [Next →](031-vilain.md)

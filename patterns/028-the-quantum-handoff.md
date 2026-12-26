@@ -30,4 +30,4 @@ Nobody understands the entire workflow. Not even the developer. Yet everything g
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](027-oop.md) · [Next →](029-qdd.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](027-oop.md) · [Next →](029-qdd.md)

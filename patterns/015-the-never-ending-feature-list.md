@@ -32,4 +32,4 @@ A multiplayer leaderboard is already being specified.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](014-the-automated-automation.md) · [Next →](016-the-perfect-application-logo.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](014-the-automated-automation.md) · [Next →](016-the-perfect-application-logo.md)

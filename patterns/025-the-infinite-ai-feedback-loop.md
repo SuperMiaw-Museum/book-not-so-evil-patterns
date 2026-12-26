@@ -41,4 +41,4 @@ It replies: *“This implementation has several issues. I recommend starting fro
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](024-the-perfectly-supervised-agent.md) · [Next →](026-human-in-the-loop.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](024-the-perfectly-supervised-agent.md) · [Next →](026-human-in-the-loop.md)

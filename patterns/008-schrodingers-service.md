@@ -37,4 +37,4 @@ At least there is no error.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](007-the-boolean-crossfire.md) · [Next →](009-cfdd.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](007-the-boolean-crossfire.md) · [Next →](009-cfdd.md)

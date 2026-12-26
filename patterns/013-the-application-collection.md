@@ -43,4 +43,4 @@ It also needs updates.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](012-the-perfectly-entertaining-history.md) · [Next →](014-the-automated-automation.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](012-the-perfectly-entertaining-history.md) · [Next →](014-the-automated-automation.md)

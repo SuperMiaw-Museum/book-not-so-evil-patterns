@@ -32,4 +32,4 @@ Developers create a smaller custom implementation to avoid using the generic sys
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](003-too-many-choices.md) · [Next →](005-the-surprise-trigger.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](003-too-many-choices.md) · [Next →](005-the-surprise-trigger.md)

@@ -45,4 +45,4 @@ Three days later, it is taken down for copyright infringement.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](016-the-perfect-application-logo.md) · [Next →](018-the-software-museum.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](016-the-perfect-application-logo.md) · [Next →](018-the-software-museum.md)

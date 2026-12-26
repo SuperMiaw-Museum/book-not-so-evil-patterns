@@ -48,4 +48,4 @@ Termination condition: none.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](030-the-lightweight-alternative.md) · [Next →](032-hero.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](030-the-lightweight-alternative.md) · [Next →](032-hero.md)

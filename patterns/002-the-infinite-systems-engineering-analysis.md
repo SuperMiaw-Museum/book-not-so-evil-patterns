@@ -32,4 +32,4 @@ The final recommendation is the original straightforward solution.
 
 ---
 
-[Book](../README.md) · [Contents](../SUMMARY.md) · [← Previous](001-the-website-itself.md) · [Next →](003-too-many-choices.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](001-the-website-itself.md) · [Next →](003-too-many-choices.md)
