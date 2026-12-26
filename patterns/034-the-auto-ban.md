@@ -1,8 +1,10 @@
-# The Auto-Ban™
+# The auto-ban™
 
 **Pattern 034 · Category: automation**
 
 **Created: 2026-12-26T08:43:49Z**
+
+**Modified: 2026-12-26T08:58:32Z**
 
 > *“A clean community starts by keeping AI and its own users out.”*
 
