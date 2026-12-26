@@ -35,5 +35,6 @@
 - [031 — VILAIN](patterns/031-vilain.md) · optimization
 - [032 — HERO](patterns/032-hero.md) · optimization
 - [033 — ADI](patterns/033-adi.md) · AI
+- [034 — The Auto-Ban™](patterns/034-the-auto-ban.md) · automation
 - [998 — The continuous degradation cycle](patterns/998-the-continuous-degradation-cycle.md) · methodology
 - [999 — The technical autobiography](patterns/999-the-technical-autobiography.md) · documentation
