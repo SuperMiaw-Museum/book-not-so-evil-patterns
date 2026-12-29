@@ -8,12 +8,12 @@ This is a small, single-author satirical book in Markdown, intended to be read d
 
 ## Priorities
 
-1. Keep the structure minimal: Markdown chapters and README.md. Do not add dependencies, frameworks, CMSs, plugins, or build pipelines.
+1. Keep the editorial structure minimal: Markdown chapters and README.md. Do not add editorial dependencies, frameworks, CMSs, plugins, or build pipelines. The isolated web edition is the only exception, governed by website/AGENTS.md.
 2. Preserve the author's voice: dry, playful, technical satire. Write in English.
 3. Never invent real-world incidents and present them as facts. Fictionalize examples and anonymize user-provided anecdotes. Fiction must remain credible to experienced developers.
 4. Draft for the author to review. Do not initialize or configure Git, commit, push, or publish unless explicitly asked.
 5. Do not modify unrelated files. Change existing chapter identifiers or filenames only for an explicitly author-approved reordering; otherwise preserve them.
-6. This project has no hosting, build, Jekyll, HTML/CSS, or deployment. Do not introduce or configure any of them.
+6. Keep the Markdown edition independent of hosting, build, Jekyll, HTML/CSS, and deployment. The website/ subproject and its dedicated .github/workflows/pages.yml may implement static publication under website/AGENTS.md; generated dist/ is disposable. Do not change editorial source for the website. Publication and DNS require separate author approval.
 7. The introduction and presentation of `README.md` are author-owned; ask for explicit handoff before editing them. Agents may update the Contents table as required by approved chapter integrations or reordering.
 
 ## Markdown chapters
@@ -45,7 +45,7 @@ This is a small, single-author satirical book in Markdown, intended to be read d
 
 - Check chapter numbering, filename uniqueness, title uniqueness, and agreement between filenames and readable metadata. Validate normal IDs independently of reserved identifiers `998` and `999`; verify that `998-the-continuous-degradation-cycle.md` and `999-the-technical-autobiography.md` retain their permanent identifiers, that `999` is the sole permanent epilogue, and that next-ID selection computes the highest normal chapter ID plus one, excluding both reserved identifiers. Ensure normal chapters never use `998` or `999`.
 - Validate relative Markdown links and any heading anchors; ensure the README Contents table matches chapter identifiers, titles, and categories and lists every normal chapter once in ascending number order, followed by `998` then `999` exactly once each at the end. Check every previous/next link against that reading order, with the last normal chapter linking forward to `998`, `998` linking back to the last normal chapter and forward to `999`, `999` linking back to `998`, no next link from `999`, and no missing targets.
-- Check that no YAML front matter, Liquid templates, or obsolete site/build artifacts remain.
+- Check that no YAML front matter or Liquid templates are introduced into editorial Markdown, and no obsolete site/build artifacts remain outside the authorized web subproject and its generated dist/.
 - For presentation-only conversions, verify that chapter prose is preserved.
-- No build or deployment is part of validation. Report what was and was not tested.
+- No build or deployment is part of editorial validation. Website validation follows website/AGENTS.md. Report what was and was not tested.
 

@@ -1,0 +1,150 @@
+import re
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlsplit
+from xml.etree import ElementTree
+
+import pytest
+
+from notsoevil_site import build, contents
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+class Page(HTMLParser):
+    def __init__(self, path):
+        super().__init__()
+        self.ids = set()
+        self.links = []
+        self.dates = []
+        self.feed(path.read_text())
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        values = dict(attrs)
+        if "id" in values:
+            assert values["id"] not in self.ids
+            self.ids.add(values["id"])
+        if tag == "time":
+            self.dates.append(values["datetime"])
+            assert values["title"].endswith("UTC")
+        for key in ("href", "src"):
+            if key in values:
+                self.links.append(values[key])
+
+
+def test_book(tmp_path):
+    chapters = contents(ROOT)
+    assert [c.number for c in chapters[-2:]] == ["998", "999"]
+    sources = [ROOT / "README.md", ROOT / "assets/mascot.png", *sorted((ROOT / "patterns").glob("*.md"))]
+    before = {path: path.read_bytes() for path in sources}
+    build(ROOT, tmp_path)
+    assert all(path.read_bytes() == data for path, data in before.items())
+    assert (tmp_path / "assets/mascot.png").read_bytes() == before[sources[1]]
+    pages = {path.name: Page(path) for path in tmp_path.glob("*.html")}
+    assert set(pages) == {"index.html", "contents.html", "categories.html", *(c.page for c in chapters)}
+    for name, page in pages.items():
+        html = (tmp_path / name).read_text()
+        assert "© 2026 SuperMiaw" in html and "CC BY-SA 4.0" in html
+        assert '<a id="random" href="contents.html#contents">' in html
+        assert "site.css" in page.links and "site.js" in page.links
+        assert "main" in page.ids
+        assert re.findall(r'<div hidden id="patterns">(.*?)</div>', html) == [
+            "".join(f'<a href="{c.page}">{c.number}</a>' for c in chapters)
+        ]
+        assert 'rel="canonical"' not in html
+        assert "https://creativecommons.org/licenses/by-sa/4.0/" in page.links
+        for link in page.links:
+            url = urlsplit(link)
+            if url.scheme:
+                continue
+            assert not url.path.startswith("/")
+            target = url.path or name
+            assert (tmp_path / target).is_file()
+            if url.fragment:
+                assert url.fragment in pages[target].ids
+    cover = (tmp_path / "index.html").read_text()
+    assert '<svg class="seal"' in cover and "assets/mascot.png" in pages["index.html"].links
+    for c in chapters:
+        raw = (ROOT / "patterns" / c.filename).read_text()
+        html = (tmp_path / c.page).read_text()
+        assert pages[c.page].dates == re.findall(r"^\*\*(?:Created|Modified): (.*?)\*\*$", raw, re.MULTILINE)
+        for stamp in pages[c.page].dates:
+            absolute = stamp.replace("T", " ").replace("Z", " UTC")
+            assert f'<time datetime="{stamp}" title="{absolute}">{absolute}</time>' in html
+        assert ("Updated <time" in html) == ("**Modified:" in raw)
+        assert f"/patterns/{c.filename}" in html
+        if c.number == "030":
+            from html import unescape
+
+            assert raw.split("```")[1].strip("\n") in unescape(html)
+    assert "Next →" not in (tmp_path / chapters[-1].page).read_text()
+    assert not (tmp_path / "sitemap.xml").exists()
+
+
+@pytest.mark.parametrize("base", ["https://example.org", "https://example.org/book/"])
+def test_public_urls(tmp_path, base):
+    build(ROOT, tmp_path, base)
+    prefix = base.rstrip("/") + "/"
+    urls = {node.text for node in ElementTree.parse(tmp_path / "sitemap.xml").findall(".//{*}loc")}
+    assert urls == {prefix + ("" if p.name == "index.html" else p.name) for p in tmp_path.glob("*.html")}
+    assert prefix + "sitemap.xml" in (tmp_path / "robots.txt").read_text()
+    for path in tmp_path.glob("*.html"):
+        url = prefix + ("" if path.name == "index.html" else path.name)
+        assert f'rel="canonical" href="{url}"' in path.read_text()
+
+
+@pytest.fixture
+def book(tmp_path):
+    (tmp_path / "patterns").mkdir()
+    for path in [ROOT / "README.md", *(ROOT / "patterns").glob("*.md")]:
+        (tmp_path / path.relative_to(ROOT)).write_bytes(path.read_bytes())
+    return tmp_path
+
+
+def test_references(book):
+    first, second = contents(book)[:2]
+    path = book / "patterns" / first.filename
+    raw = path.read_text()
+    path.write_text(raw.replace("## Problem", f"## Problem\n\n[Here](#solution) [There]({second.filename}#problem)"))
+    from notsoevil_site.book import render
+
+    chapters = contents(book)
+    render(book, chapters)
+    assert f'href="{second.page}#problem"' in chapters[0].body
+    assert 'href="#solution"' in chapters[0].body
+    path.write_text(path.read_text().replace("#solution", "#missing"))
+    with pytest.raises(ValueError, match="Broken anchor"):
+        build(book, book / "out")
+
+
+@pytest.mark.parametrize(
+    "old,new,error",
+    [
+        ("Category: architecture", "Category: other", "Metadata"),
+        ("2026-10-22T", "2026-02-30T", "day"),
+        ("[Book]", "[Home]", "navigation"),
+        ("## Problem", "## Problem\n\n[Missing](missing.md)", "Broken link"),
+    ],
+)
+def test_bad_chapter(book, old, new, error):
+    path = book / "patterns" / contents(book)[0].filename
+    path.write_text(path.read_text().replace(old, new))
+    with pytest.raises(ValueError, match=error):
+        build(book, book / "out")
+    assert not (book / "out").exists()
+
+
+def test_order_and_output_protection(book):
+    readme = book / "README.md"
+    lines = readme.read_text().splitlines()
+    lines[-2:] = reversed(lines[-2:])
+    readme.write_text("\n".join(lines))
+    with pytest.raises(ValueError, match="order"):
+        contents(book)
+    with pytest.raises(ValueError, match="Unsafe"):
+        build(book, book / "patterns/output")
+    (book / "occupied").mkdir()
+    (book / "occupied/file").touch()
+    with pytest.raises(ValueError, match="empty"):
+        build(book, book / "occupied")
