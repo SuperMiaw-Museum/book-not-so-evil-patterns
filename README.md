@@ -1,8 +1,8 @@
 # Not so evil patterns
 
-[![Build](https://img.shields.io/badge/build-N%2FA-lightgrey)](./README.md)
-[![Tests](https://img.shields.io/badge/tests-N%2FA-lightgrey)](./README.md)
-[![Delivery](https://img.shields.io/badge/delivery-OK-brightgreen)](./README.md)
+[![Website](https://github.com/SuperMiaw/book-not-so-evil-patterns/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/SuperMiaw/book-not-so-evil-patterns/actions/workflows/pages.yml)
+[![Last commit](https://img.shields.io/github/last-commit/SuperMiaw/book-not-so-evil-patterns/main?display_timestamp=committer)](https://github.com/SuperMiaw/book-not-so-evil-patterns/commits/main/)
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue)](./LICENSE)
 
 <p align="center">
   <a href="./README.md">
