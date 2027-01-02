@@ -45,7 +45,7 @@ Discover how to move business logic closer to your data, turn repetitive tasks i
 | 018 | [The software museum](patterns/018-the-software-museum.md) | software architecture |
 | 019 | [The perfectly managed software afterlife](patterns/019-the-perfectly-managed-software-afterlife.md) | lifecycle |
 | 020 | [The book as code](patterns/020-the-book-as-code.md) | devops |
-| 021 | [BDP](patterns/021-bdp.md) | methodology |
+| 021 | [The perfectly maintained backlog](patterns/021-bdp.md) | methodology |
 | 022 | [The outdoor gate as code](patterns/022-the-outdoor-gate-as-code.md) | devops |
 | 023 | [The perfectly planned vacation](patterns/023-the-perfectly-planned-vacation.md) | productivity |
 | 024 | [The perfectly supervised agent](patterns/024-the-perfectly-supervised-agent.md) | automation |
@@ -53,11 +53,11 @@ Discover how to move business logic closer to your data, turn repetitive tasks i
 | 026 | [Human in the loop](patterns/026-human-in-the-loop.md) | AI |
 | 027 | [OOP](patterns/027-oop.md) | software engineering |
 | 028 | [The quantum handoff](patterns/028-the-quantum-handoff.md) | automation |
-| 029 | [QDD](patterns/029-qdd.md) | AI |
+| 029 | [The perfectly redundant subscription](patterns/029-qdd.md) | AI |
 | 030 | [The lightweight alternative](patterns/030-the-lightweight-alternative.md) | software architecture |
 | 031 | [VILAIN](patterns/031-vilain.md) | optimization |
 | 032 | [HERO](patterns/032-hero.md) | optimization |
-| 033 | [ADI](patterns/033-adi.md) | AI |
+| 033 | [The self-aware author](patterns/033-adi.md) | AI |
 | 034 | [The auto-ban™](patterns/034-the-auto-ban.md) | automation |
 | 998 | [The continuous degradation cycle](patterns/998-the-continuous-degradation-cycle.md) | methodology |
 | 999 | [The technical autobiography](patterns/999-the-technical-autobiography.md) | documentation |
