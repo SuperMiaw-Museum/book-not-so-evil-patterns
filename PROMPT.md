@@ -62,9 +62,11 @@ Do not duplicate a chapter catalog or technical instructions in this prompt.
 After a completed integration has been verified, briefly report the changed
 files, validation results, and any blockers or unapproved decisions.
 Suggest one concise Conventional Commit message reflecting the actual changes.
-Preserve the reader's surprise: never reveal an acronym's expansion, the
-pattern's punchline, or its central twist in the commit message. Prefer a
-neutral message such as `feat: introduce CFDD` when irony would be a spoiler.
+Write commit messages in lowercase, with dry, understated humor consistent
+with the book's voice. Preserve the reader's surprise: never reveal an
+acronym's expansion, the pattern's punchline, or its central twist.
+If humor would spoil the joke, prefer a neutral message such as
+`feat: introduce cfdd`.
 Never create a commit automatically. Continue to the next draft only when
 the author requests it.
 

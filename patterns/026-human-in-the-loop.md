@@ -4,33 +4,57 @@
 
 **Created: 2026-10-31T12:01:10Z**
 
-**Modified: 2026-12-06T11:48:05Z**
+**Modified: 2027-01-02T09:19:40Z**
 
-> *“Who came first, the human or the agent?”*
+> *“Happy humans generate more tasks.”*
 
 ## Problem
 
-AI agents can handle increasingly complex tasks, but leaving them completely unsupervised would be irresponsible. Human oversight is essential to ensure quality, safety, and accountability.
+AI agents are becoming increasingly autonomous and productive. Unfortunately, their productivity remains limited by the human capacity to provide new assignments.
+
+Keeping humans in the loop is therefore essential to prevent agents from running out of work.
 
 ## Solution
 
-Introduce a human approval step into every AI workflow. The agent generates code, proposes changes, and requests confirmation before proceeding. As productivity increases, the agent produces more work than a human can reasonably review. Fortunately, humans are excellent at adapting.
+Turn AI-assisted development into an idle game.
 
-Introduce notifications, approval queues, and dashboards to help them keep up. When an agent runs out of tasks, encourage the human to provide more instructions. Soon, the human spends the entire day reviewing outputs, answering questions, and preparing new assignments. The agent handles the actual work, while the human ensures the workflow never stops.
+Provide humans with a dashboard displaying active tasks, recent achievements, resource consumption, and available production capacity. Every completed task gives them a sense of accomplishment and encourages them to start another.
+
+The game mechanics are already available:
+
+| Game mechanic       | Implementation             |
+| ------------------- | -------------------------- |
+| Resources           | Tokens                     |
+| Production units    | AI agents                  |
+| Base building       | Development infrastructure |
+| Technology tree     | Agent capabilities         |
+| Production upgrades | Orchestration tools        |
+| Seasonal pass       | AI subscription            |
+| Time-gated content  | Usage quotas               |
+| Final boss          | `BLOCKED`                  |
+
+Encourage players to improve their production infrastructure. These improvements conveniently provide additional work for their agents.
+
+Humans enjoy seeing their ideas come to life, while agents benefit from a continuous supply of tasks.
 
 ## Benefits
 
-- AI agents remain under continuous human supervision.
-- Humans always have something productive to do.
-- Idle time is eliminated on both sides of the workflow.
+- Increased human engagement.
+- Continuous generation of new assignments.
+- Reduced agent idle time.
+- Humans voluntarily improve their own productivity.
 
 ## Success metric
 
-More human interactions per hour than tasks completed.
+Human retention rate.
 
 ## The ultimate achievement
 
-Humans enjoy working with AI so much that they no longer remember when to stop.
+**Touch Grass — Legendary achievement**
+
+Close the monitor for 24 consecutive hours.
+
+*0% of players unlocked.*
 
 ---
 
