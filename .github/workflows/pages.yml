@@ -32,7 +32,10 @@ jobs:
       - name: Build website
         env:
           SITE_URL: ${{ steps.pages.outputs.base_url }}
-        run: uv run --locked notsoevil-site build --site-url "$SITE_URL" --updated-at "$(git log -1 --format=%cI)"
+        shell: bash
+        run: |
+          SITE_URL="${SITE_URL/#http:/https:}"
+          uv run --locked notsoevil-site build --site-url "$SITE_URL" --updated-at "$(git log -1 --format=%cI)"
       - uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: dist/

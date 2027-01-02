@@ -10,6 +10,7 @@ from .book import Chapter, contents, date, render, slug
 
 BOOK = "Not so evil patterns"
 TAGLINE = "Great idea. Perfect execution."
+DESCRIPTION = "A satirical collection of software engineering patterns that take good ideas to absurd conclusions."
 REPO = "https://github.com/SuperMiaw/book-not-so-evil-patterns"
 
 
@@ -80,10 +81,11 @@ def pages(chapters: list[Chapter], base: str, repo: str, updated_at: str = ""):
     updated = f'<p class="last-updated">{revision_date(updated_at)}</p>' if updated_at else ""
     page(
         "",
-        BOOK,
-        f"{BOOK}. {TAGLINE}",
+        f"{BOOK} — software engineering satire",
+        DESCRIPTION,
         f"""<h1>{BOOK}</h1>
 <p><em>{TAGLINE}</em></p>
+<p>{DESCRIPTION}</p>
 {updated}
 <p><a href="{chapters[0].page}">Start reading →</a></p>
 <a id="contents" href="contents.html#contents">Table of contents</a>
@@ -108,7 +110,7 @@ def pages(chapters: list[Chapter], base: str, repo: str, updated_at: str = ""):
         page(
             c.page,
             f"{c.title} · {BOOK}",
-            f"Pattern {c.number} in {BOOK}. {c.title} · {c.category}",
+            f"{c.title} — {c.tagline}" if c.tagline else f"Pattern {c.number} in {BOOK}. {c.title} · {c.category}",
             f"""<article><h1 id="{slug(c.title)}">{escape(c.title)}</h1>
 <p>Pattern {c.number} · Category: {escape(c.category)}</p>
 <p>{c.dates}</p>

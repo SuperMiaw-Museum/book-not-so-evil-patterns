@@ -22,6 +22,7 @@ class Chapter:
     category: str
     dates: str = ""
     body: str = ""
+    tagline: str = ""
 
     @property
     def page(self):
@@ -140,8 +141,11 @@ def render(source: Path, chapters: list[Chapter]):
         if name == "030-the-lightweight-alternative.md":
             if [token.type for token in tokens] != ["fence", "hr", "paragraph_open", "inline", "paragraph_close"]:
                 raise ValueError(f"Expected ASCII illustration: {name}")
-        elif headings != SECTIONS or not re.match(r"> \*“[^\n]+”\*\n", body):
-            raise ValueError(f"Invalid sections or tagline: {name}")
+        else:
+            tagline = re.match(r"> \*“([^\n]+)”\*\n", body)
+            if headings != SECTIONS or tagline is None:
+                raise ValueError(f"Invalid sections or tagline: {name}")
+            chapter.tagline = tagline[1]
         chapter.body = MARKDOWN.renderer.render(tokens, MARKDOWN.options, {})
     for name, target, fragment in references:
         if fragment not in anchors[target]:

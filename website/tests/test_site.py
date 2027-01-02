@@ -17,6 +17,8 @@ class Page(HTMLParser):
         self.ids = set()
         self.links = []
         self.dates = []
+        self.robots = []
+        self.descriptions = []
         self.feed(path.read_text())
         self.close()
 
@@ -25,6 +27,11 @@ class Page(HTMLParser):
         if "id" in values:
             assert values["id"] not in self.ids
             self.ids.add(values["id"])
+        if tag == "meta":
+            if values.get("name", "").lower() in ("robots", "googlebot"):
+                self.robots.append(values.get("content", ""))
+            if values.get("name", "").lower() == "description":
+                self.descriptions.append(values.get("content", ""))
         if tag == "time":
             self.dates.append(values["datetime"])
             assert values["title"].endswith("UTC")
@@ -104,6 +111,33 @@ def test_revision_date(tmp_path, stamp):
     assert 'title="2026-12-29 17:00:00 UTC">2026-12-29 17:00:00 UTC</time>' in cover
     assert Page(tmp_path / "index.html").dates == ["2026-12-29T17:00:00Z"]
     assert 'class="last-updated"' not in (tmp_path / "contents.html").read_text()
+
+
+def test_indexing_readiness(tmp_path):
+    base = "https://evil.miaw.fr/"
+    build(ROOT, tmp_path, base)
+    cover = (tmp_path / "index.html").read_text()
+    assert "<title>Not so evil patterns — software engineering satire</title>" in cover
+    assert "A satirical collection of software engineering patterns" in cover
+    urls = {node.text for node in ElementTree.parse(tmp_path / "sitemap.xml").findall(".//{*}loc")}
+    assert base + "sitemap.xml" in (tmp_path / "robots.txt").read_text()
+    descriptions = set()
+    for path in tmp_path.glob("*.html"):
+        html = path.read_text()
+        page = Page(path)
+        assert not any("noindex" in rule.lower() for rule in page.robots)
+        canonical = base + ("" if path.name == "index.html" else path.name)
+        assert f'rel="canonical" href="{canonical}"' in html
+        assert canonical in urls
+        assert len(page.descriptions) == 1 and page.descriptions[0] and page.descriptions[0] not in descriptions
+        descriptions.add(page.descriptions[0])
+    first = contents(ROOT)[0]
+    chapter = tmp_path / first.page
+    assert "<article>" in chapter.read_text()
+    assert "<h2" in chapter.read_text()
+    raw = (ROOT / "patterns" / first.filename).read_text()
+    tagline = re.search(r"> \*“([^\n]+)”\*", raw)
+    assert tagline and tagline[1] in Page(chapter).descriptions[0]
 
 
 def test_invalid_revision_date(tmp_path):
