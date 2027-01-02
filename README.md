@@ -59,5 +59,6 @@ Discover how to move business logic closer to your data, turn repetitive tasks i
 | 032 | [HERO](patterns/032-hero.md) | optimization |
 | 033 | [The self-aware author](patterns/033-adi.md) | AI |
 | 034 | [The auto-ban™](patterns/034-the-auto-ban.md) | automation |
+| 035 | [The perfectly pre-approved agent](patterns/035-the-perfectly-pre-approved-agent.md) | automation |
 | 998 | [The continuous degradation cycle](patterns/998-the-continuous-degradation-cycle.md) | methodology |
 | 999 | [The technical autobiography](patterns/999-the-technical-autobiography.md) | documentation |

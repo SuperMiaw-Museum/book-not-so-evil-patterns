@@ -42,4 +42,4 @@ The user decides that creating and maintaining his own community platform would 
 
 ---
 
-[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](033-adi.md) · [Next →](998-the-continuous-degradation-cycle.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](033-adi.md) · [Next →](035-the-perfectly-pre-approved-agent.md)

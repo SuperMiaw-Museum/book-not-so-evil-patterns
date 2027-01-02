@@ -32,4 +32,4 @@ The book becomes a comprehensive record of its own development process. Naturall
 
 ---
 
-[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](034-the-auto-ban.md) · [Next →](999-the-technical-autobiography.md)
+[Book](../README.md) · [Contents](../README.md#contents) · [← Previous](035-the-perfectly-pre-approved-agent.md) · [Next →](999-the-technical-autobiography.md)
