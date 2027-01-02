@@ -76,7 +76,7 @@ def render(source: Path, chapters: list[Chapter]):
     references = []
     for index, chapter in enumerate(chapters):
         name = chapter.filename
-        if name != f"{chapter.number}-{slug(chapter.title)}.md":
+        if not re.fullmatch(rf"{chapter.number}-[a-z0-9]+(?:-[a-z0-9]+)*\.md", name):
             raise ValueError(f"Filename mismatch: {name}")
         raw = (source / "patterns" / name).read_text()
         header = f"# {chapter.title}\n\n**Pattern {chapter.number} · Category: {chapter.category}**\n\n"

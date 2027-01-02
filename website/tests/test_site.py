@@ -153,6 +153,33 @@ def test_bad_chapter(book, old, new, error):
     assert not (book / "out").exists()
 
 
+def test_renamed_chapter_keeps_original_route(book):
+    from notsoevil_site.book import render
+
+    chapter = contents(book)[0]
+    new_title = "A renamed editorial title"
+    path = book / "patterns" / chapter.filename
+    path.write_text(path.read_text().replace(f"# {chapter.title}\n", f"# {new_title}\n", 1))
+    readme = book / "README.md"
+    readme.write_text(readme.read_text().replace(f"[{chapter.title}](patterns/", f"[{new_title}](patterns/", 1))
+    chapters = contents(book)
+    render(book, chapters)
+    assert chapters[0].title == new_title
+    assert chapters[0].filename == chapter.filename
+    assert chapters[0].page == chapter.page
+    assert f'href="{chapter.page}"' in chapters[1].body
+
+
+@pytest.mark.parametrize("filename", ["777-website.md", "001-.md", "001-invalid_slug.md", "001--website.md"])
+def test_invalid_chapter_filename(book, filename):
+    from notsoevil_site.book import render
+
+    chapters = contents(book)
+    chapters[0].filename = filename
+    with pytest.raises(ValueError, match="Filename mismatch"):
+        render(book, chapters)
+
+
 def test_order_and_output_protection(book):
     readme = book / "README.md"
     lines = readme.read_text().splitlines()
